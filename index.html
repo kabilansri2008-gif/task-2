@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Calculator</title>
+    <meta
+      name="description"
+      content="A modern, responsive calculator web app built with HTML, CSS, and JavaScript."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="navbar">
+        <a href="#home" class="brand">🧮 Calculator</a>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#calculator" class="nav-link">Calculator</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          🌙 Dark
+        </button>
+      </header>
+
+      <main>
+        <section id="home" class="section hero">
+          <div class="hero-content">
+            <p class="eyebrow">Fast • Clean • Responsive</p>
+            <h1>Perform calculations with style.</h1>
+            <p>
+              Enjoy a sleek calculator experience built for speed, simplicity, and everyday use on any device.
+            </p>
+            <a href="#calculator" class="primary-btn">Open Calculator</a>
+          </div>
+          <div class="hero-card" aria-hidden="true">
+            <div class="mini-display">sin(30) + π</div>
+            <div class="mini-result">1.5</div>
+            <div class="mini-grid">
+              <span>7</span><span>8</span><span>9</span>
+              <span>4</span><span>5</span><span>6</span>
+              <span>1</span><span>2</span><span>3</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="calculator" class="section calculator-section">
+          <div class="calculator-card">
+            <div class="calculator-header">
+              <div>
+                <p class="eyebrow">Interactive</p>
+                <h2>Smart Calculator</h2>
+              </div>
+              <div class="toolbar">
+                <button id="scientificToggle" class="scientific-toggle" type="button">Scientific ⌄</button>
+                <p class="calculator-subtitle">Keyboard-friendly and fully responsive.</p>
+              </div>
+            </div>
+
+            <div class="display-panel">
+              <div id="display" class="display" aria-live="polite">0</div>
+            </div>
+
+            <div id="scientificPanel" class="scientific-panel hidden" aria-label="Scientific buttons">
+              <button class="btn sci-btn" data-action="scientific" data-value="x²" type="button">x²</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="x³" type="button">x³</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="xʸ" type="button">xʸ</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="√x" type="button">√x</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="∛x" type="button">∛x</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="1/x" type="button">1/x</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="π" type="button">π</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="e" type="button">e</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="sin" type="button">sin</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="cos" type="button">cos</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="tan" type="button">tan</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="ln" type="button">ln</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="log₁₀" type="button">log₁₀</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="log₂" type="button">log₂</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="eˣ" type="button">eˣ</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="10ˣ" type="button">10ˣ</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="n!" type="button">n!</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="|x|" type="button">|x|</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="ceil" type="button">ceil</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="floor" type="button">floor</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="round" type="button">round</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="rand" type="button">rand</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="randInt" type="button">randInt</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="mod" type="button">mod</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="±" type="button">±</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="(" type="button">(</button>
+              <button class="btn sci-btn" data-action="scientific" data-value=")" type="button">)</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="AND" type="button">AND</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="OR" type="button">OR</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="XOR" type="button">XOR</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="NOT" type="button">NOT</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="<<" type="button">&lt;&lt;</button>
+              <button class="btn sci-btn" data-action="scientific" data-value=">>" type="button">&gt;&gt;</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="MC" type="button">MC</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="MR" type="button">MR</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="MS" type="button">MS</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="M+" type="button">M+</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="M-" type="button">M-</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="Deg" type="button">Deg</button>
+              <button class="btn sci-btn" data-action="scientific" data-value="Rad" type="button">Rad</button>
+            </div>
+
+            <div class="calculator-grid" role="group" aria-label="Calculator buttons">
+              <button class="btn btn-accent" data-action="clear" type="button">AC</button>
+              <button class="btn btn-accent" data-action="delete" type="button">⌫</button>
+              <button class="btn btn-accent" data-action="percent" type="button">%</button>
+              <button class="btn btn-operator" data-value="÷" type="button">÷</button>
+
+              <button class="btn" data-value="7" type="button">7</button>
+              <button class="btn" data-value="8" type="button">8</button>
+              <button class="btn" data-value="9" type="button">9</button>
+              <button class="btn btn-operator" data-value="×" type="button">×</button>
+
+              <button class="btn" data-value="4" type="button">4</button>
+              <button class="btn" data-value="5" type="button">5</button>
+              <button class="btn" data-value="6" type="button">6</button>
+              <button class="btn btn-operator" data-value="-" type="button">−</button>
+
+              <button class="btn" data-value="1" type="button">1</button>
+              <button class="btn" data-value="2" type="button">2</button>
+              <button class="btn" data-value="3" type="button">3</button>
+              <button class="btn btn-operator" data-value="+" type="button">+</button>
+
+              <button class="btn btn-zero" data-value="0" type="button">0</button>
+              <button class="btn" data-value="." type="button">.</button>
+              <button class="btn btn-equals" data-action="equals" type="button">=</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section info-section">
+          <div class="info-card">
+            <p class="eyebrow">About</p>
+            <h3>Designed for a polished daily workflow.</h3>
+            <p>
+              This app combines modern visuals, responsive behavior, and a smooth user experience for quick calculations at work, school, or home.
+            </p>
+          </div>
+        </section>
+
+        <section id="contact" class="section info-section">
+          <div class="info-card">
+            <p class="eyebrow">Contact</p>
+            <h3>Need help or want a custom feature?</h3>
+            <p>
+              Reach out and share your ideas. This calculator is a solid foundation for even more interactive tools.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 Calculator App. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
